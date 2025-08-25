@@ -2440,7 +2440,7 @@
 		(fields_autoplaced yes)
 		(uuid "217a816e-97eb-41a6-b3df-454c9c24942e")
 		(property "Reference" "Y2"
-			(at 164.465 64.4524 90)
+			(at 163.83 64.4524 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2448,8 +2448,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
-			(at 164.465 66.9924 90)
+		(property "Value" "16MHz"
+			(at 163.83 66.9924 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2518,7 +2518,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 95.885 44.4499 0)
 			(effects
 				(font
@@ -2546,6 +2546,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 93.6625 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
 			(at 93.6625 43.18 0)
 			(effects
 				(font
@@ -2587,7 +2596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 152.0825 66.3574 0)
 			(effects
 				(font
@@ -2707,7 +2716,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery")
-		(at 279.0825 42.2275 0)
+		(at 278.765 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2716,7 +2725,7 @@
 		(fields_autoplaced yes)
 		(uuid "3dc2bce0-8f35-458a-8ae4-1372238107e1")
 		(property "Reference" "BT1"
-			(at 282.575 40.3859 0)
+			(at 282.2575 41.3384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2725,7 +2734,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 282.575 42.9259 0)
+			(at 282.2575 43.8784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2734,7 +2743,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.0825 40.7035 90)
+			(at 278.765 41.656 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2743,7 +2752,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 279.0825 40.7035 90)
+			(at 278.765 41.656 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2752,7 +2761,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 279.0825 42.2275 0)
+			(at 278.765 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2794,7 +2803,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 104.775 44.4499 0)
 			(effects
 				(font
@@ -2830,6 +2839,15 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 102.5525 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "414ef892-ccd6-4dbd-ad26-dfbd036e2508")
 		)
@@ -2847,7 +2865,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 274.32 73.3425 0)
+		(at 274.32 73.3425 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2856,7 +2874,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e202688-8bd5-4576-952c-c60e5f6a2881")
 		(property "Reference" "R7"
-			(at 276.5425 72.0724 0)
+			(at 273.0499 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2864,8 +2882,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 276.5425 74.6124 0)
+		(property "Value" "330"
+			(at 275.5899 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2874,7 +2892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 272.542 73.3425 90)
+			(at 274.32 75.1205 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2892,6 +2910,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 274.32 73.3425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
 			(at 274.32 73.3425 0)
 			(effects
 				(font
@@ -3229,7 +3256,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 116.84 45.7199 0)
 			(effects
 				(font
@@ -3298,7 +3325,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 152.0825 79.3749 0)
 			(effects
 				(font
@@ -3366,7 +3393,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 148.2725 50.8 90)
 			(effects
 				(font
@@ -3401,6 +3428,15 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 148.2725 53.6575 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "822ecd6a-fcbe-406c-bd62-07e50bde6804")
 		)
@@ -3418,7 +3454,7 @@
 	)
 	(symbol
 		(lib_id "ATMEGA328P-AU:ATMEGA328PB-AU")
-		(at 219.3925 60.325 0)
+		(at 215.9 60.0075 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3427,7 +3463,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba54ef1d-d58f-4e91-8282-668503fa7122")
 		(property "Reference" "U4"
-			(at 219.3925 27.94 0)
+			(at 215.9 27.6225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3435,7 +3471,7 @@
 			)
 		)
 		(property "Value" "ATMEGA328PB-AU"
-			(at 219.3925 30.48 0)
+			(at 215.9 30.1625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3443,7 +3479,7 @@
 			)
 		)
 		(property "Footprint" "ATMEGA328PB-AU:QFP80P900X900X120-32N"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3453,7 +3489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3462,7 +3498,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3471,7 +3507,7 @@
 			)
 		)
 		(property "MF" "Microchip Technology"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3481,7 +3517,7 @@
 			)
 		)
 		(property "DESCRIPTION" "Avr 32kb f , 1kb Eeprom, 2kb Ram, - 20mhz, Tqfp, Ind Temp, Green 5 v"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3491,7 +3527,7 @@
 			)
 		)
 		(property "PACKAGE" "TQFP-32 Atmel"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3501,7 +3537,7 @@
 			)
 		)
 		(property "PRICE" "1.45 USD"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3511,7 +3547,7 @@
 			)
 		)
 		(property "Package" "TQFP-32 Microchip Technology / Atmel"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3521,7 +3557,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/ATMEGA328PB-AU/Microchip/view-part/?ref=eda"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3531,7 +3567,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3541,7 +3577,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ATMEGA328PB-AU/Microchip/view-part/?ref=snap"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3551,7 +3587,7 @@
 			)
 		)
 		(property "MP" "ATMEGA328PB-AU"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3561,7 +3597,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3571,7 +3607,7 @@
 			)
 		)
 		(property "AVAILABILITY" "Unavailable"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3581,7 +3617,7 @@
 			)
 		)
 		(property "Description_1" "\n                        \n                            AVR AVR® ATmega, Functional Safety (FuSa) Microcontroller IC 8-Bit 20MHz 32KB (16K x 16) FLASH 32-TQFP (7x7)\n                        \n"
-			(at 219.3925 60.325 0)
+			(at 215.9 60.0075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3713,7 +3749,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 164.465 77.7875 90)
 			(effects
 				(font
@@ -3748,6 +3784,15 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 164.465 80.9625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "95b7b16a-8092-4ffe-8ce7-bc876cec2651")
 		)
@@ -3765,16 +3810,15 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 269.875 42.2275 0)
+		(at 265.43 42.545 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bbd513a0-5be7-4e18-bf7f-0754fd46ae94")
 		(property "Reference" "C5"
-			(at 273.05 40.0684 0)
+			(at 268.605 40.3859 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3782,8 +3826,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
-			(at 273.05 42.6084 0)
+		(property "Value" "100nF"
+			(at 264.16 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3792,7 +3836,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.8402 46.0375 0)
+			(at 266.3952 46.355 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3801,7 +3845,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 269.875 42.2275 0)
+			(at 265.43 42.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3810,7 +3854,16 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 269.875 42.2275 0)
+			(at 265.43 42.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 265.43 42.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3852,7 +3905,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "32.768KHz"
 			(at 31.75 58.1024 90)
 			(effects
 				(font
@@ -3880,6 +3933,15 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
+			(at 27.94 56.8325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
 			(at 27.94 56.8325 0)
 			(effects
 				(font
@@ -3922,7 +3984,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7k"
 			(at 101.9175 139.0649 0)
 			(effects
 				(font
@@ -3950,6 +4012,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 99.695 137.795 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
 			(at 99.695 137.795 0)
 			(effects
 				(font
@@ -4212,7 +4283,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 158.115 39.0524 0)
 			(effects
 				(font
@@ -4282,7 +4353,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7k"
 			(at 112.7125 137.7949 0)
 			(effects
 				(font
@@ -4310,6 +4381,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 110.49 136.525 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" ""
 			(at 110.49 136.525 0)
 			(effects
 				(font
