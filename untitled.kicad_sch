@@ -1024,7 +1024,7 @@
 	)
 	(hierarchical_label "RX"
 		(shape input)
-		(at 72.0725 60.325 0)
+		(at 88.9 60.0075 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1048,7 +1048,7 @@
 	)
 	(hierarchical_label "Vcc"
 		(shape passive)
-		(at 72.0725 57.785 0)
+		(at 88.9 57.4675 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1060,7 +1060,7 @@
 	)
 	(hierarchical_label "TX"
 		(shape output)
-		(at 72.0725 62.865 0)
+		(at 88.9 62.5475 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1192,7 +1192,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 72.0725 55.245 0)
+		(at 88.9 54.9275 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1398,7 +1398,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 66.9925 57.785 0)
+		(at 83.82 57.4675 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1406,7 +1406,7 @@
 		(dnp no)
 		(uuid "c43b2a34-6b44-4820-8d8d-8c47fc7a4c00")
 		(property "Reference" "J2"
-			(at 67.6275 50.8 0)
+			(at 84.455 50.4825 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1414,7 +1414,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 67.6275 53.34 0)
+			(at 84.455 53.0225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1422,7 +1422,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 66.9925 57.785 0)
+			(at 83.82 57.4675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1431,7 +1431,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 66.9925 57.785 0)
+			(at 83.82 57.4675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1440,7 +1440,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 66.9925 57.785 0)
+			(at 83.82 57.4675 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1449,7 +1449,7 @@
 			)
 		)
 		(property "Purpose" "Serial UART"
-			(at 67.31 65.405 0)
+			(at 84.1375 65.0875 0)
 			(effects
 				(font
 					(size 1.27 1.27)
